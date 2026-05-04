@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Simple demo landing page with a WhatsApp-inspired look and official app links."
+    />
+    <title>WhatsApp — demo landing</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a href="#" class="logo" aria-label="Home">
+          <span class="logo-mark" aria-hidden="true"></span>
+          <span class="logo-text">WhatsApp</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a href="https://www.whatsapp.com/download" class="nav-link" target="_blank" rel="noopener noreferrer">Apps</a>
+          <a href="https://www.whatsapp.com" class="nav-link" target="_blank" rel="noopener noreferrer">Features</a>
+          <a href="https://web.whatsapp.com" class="btn btn-outline btn-sm nav-cta" target="_blank" rel="noopener noreferrer">Web</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="shell hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Private messaging — demo page</p>
+            <h1>Message with people who matter.</h1>
+            <p class="lede">
+              Simple conversations, dependable delivery, and a calm place to chat.
+              This is a small sample landing inspired by WhatsApp’s visual language —
+              CTAs below go to the real product.
+            </p>
+            <div class="hero-actions">
+              <a
+                href="https://web.whatsapp.com"
+                class="btn btn-primary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open WhatsApp Web
+              </a>
+              <a
+                href="https://www.whatsapp.com/download"
+                class="btn btn-ghost"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Get the app
+              </a>
+            </div>
+            <p class="fine-print">
+              Not affiliated with Meta. Links point to official WhatsApp properties.
+            </p>
+          </div>
+          <div class="hero-panel" aria-hidden="true">
+            <div class="phone">
+              <div class="phone-notch"></div>
+              <div class="chat-thread">
+                <div class="bubble bubble-in"><span class="bubble-text">Hey, are we still on for later?</span></div>
+                <div class="bubble bubble-out"><span class="bubble-text">Yes — I’ll ping you when I’m free.</span></div>
+                <div class="bubble bubble-in"><span class="bubble-text">Perfect. See you soon.</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="features">
+        <div class="shell">
+          <h2 class="section-title">Why people keep chatting here</h2>
+          <ul class="feature-grid">
+            <li class="feature-card">
+              <h3>Private by default</h3>
+              <p>End-to-end encryption keeps personal conversations between you and who you choose.</p>
+            </li>
+            <li class="feature-card">
+              <h3>Works everywhere</h3>
+              <p>Use your phone, desktop browser, or download the app — pick what fits your day.</p>
+            </li>
+            <li class="feature-card">
+              <h3>Built for groups</h3>
+              <p>Stay in sync with family, teams, and communities without juggling a dozen tools.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cta-band">
+        <div class="shell cta-inner">
+          <div>
+            <h2 class="cta-title">Ready when you are</h2>
+            <p class="cta-sub">Jump into Web WhatsApp or grab the mobile app.</p>
+          </div>
+          <div class="cta-actions">
+            <a href="https://web.whatsapp.com" class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">Continue in browser</a>
+            <a href="https://www.whatsapp.com/download" class="btn btn-outline btn-lg" target="_blank" rel="noopener noreferrer">Download</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <p>Demo landing page — for learning and layout only.</p>
+        <p>
+          <a href="https://www.whatsapp.com/legal" target="_blank" rel="noopener noreferrer">WhatsApp legal</a>
+          ·
+          <a href="https://www.whatsapp.com" target="_blank" rel="noopener noreferrer">whatsapp.com</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
